@@ -1,0 +1,12 @@
+prefix=d:/project/Python/venv/Library
+exec_prefix=d:/project/Python/venv/Library
+libdir=d:/project/Python/venv/Library/lib
+includedir=d:/project/Python/venv/Library/include
+
+Name: libzmq
+Description: 0MQ c++ library
+Version: 4.3.5
+Libs: -L${libdir} -lzmq
+Libs.private: 
+Requires.private: 
+Cflags: -I${includedir} 
